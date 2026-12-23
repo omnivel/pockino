@@ -4,7 +4,7 @@ A pocket money and savings tracker for students. Record what you get and spend, 
 
 Built for the IAIB 2026 "BUILD - Financial Literacy" problem statement (MoneyWise: Pocket Money and Savings Tracker).
 
-**Live app:** _add your link here_
+**Live app:** https://omnivel.github.io/pockino/
 
 ## Screenshots
 
